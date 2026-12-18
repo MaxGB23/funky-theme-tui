@@ -1,11 +1,11 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "theme": {
-    "accent": "#c792ea",
+    "accent": "#eaa9fc",
     "background": "#181520",
     "backgroundElement": "#201d2a",
     "backgroundPanel": "#1c1925",
-    "border": "#292740",
+    "border": "#4e4b594c",
     "borderActive": "#b2b3ff",
     "borderSubtle": "#544f64",
     "diffAdded": "#b9ffba",
@@ -15,7 +15,7 @@
     "diffContextBg": "#1c1925",
     "diffHighlightAdded": "#b9ffba",
     "diffHighlightRemoved": "#ff718f",
-    "diffHunkHeader": "#8b8f9e",
+    "diffHunkHeader": "#9b9fb0",
     "diffLineNumber": "#606685",
     "diffRemoved": "#ff718f",
     "diffRemovedBg": "#3a121b",
@@ -32,12 +32,12 @@
     "markdownImageText": "#ffa8e6",
     "markdownLink": "#96e7ff",
     "markdownLinkText": "#96e7ff",
-    "markdownListEnumeration": "#8b8f9e",
+    "markdownListEnumeration": "#9b9fb0",
     "markdownListItem": "#fff9b7",
     "markdownStrong": "#96e7ff",
     "markdownText": "#eff0eb",
     "primary": "#c792ea",
-    "secondary": "#8b8f9e",
+    "secondary": "#9b9fb0",
     "success": "#b9ffba",
     "syntaxComment": "#8e8ea7",
     "syntaxFunction": "#96e7ff",
@@ -49,7 +49,7 @@
     "syntaxType": "#fff9b7",
     "syntaxVariable": "#f8f8f2",
     "text": "#eff0eb",
-    "textMuted": "#8b8f9e",
+    "textMuted": "#9b9fb0",
     "warning": "#f6ff98"
   }
 }
